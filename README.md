@@ -1,7 +1,8 @@
 # Double-Dimer Loops Break the Smooth-Boundary Barrier From Jagged Hole-Free Shapes to the Sphere
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v1.27` (December 17, 2026)
+**Release:** `v1.27` (December 17, 2026)  
+**Zenodo Concept DOI:** [10.5281/zenodo.25315860](https://doi.org/10.5281/zenodo.25315860)
 
 This repository contains the frozen manuscript (`v1.27`), public LaTeX source with figures, and Lean 4 formalization companion (`lean/` and `comparator/`) for *Double-Dimer Loops Break the Smooth-Boundary Barrier From Jagged Hole-Free Shapes to the Sphere*.
 
@@ -23,6 +24,7 @@ Superposing two independent uniform Temperleyan domino tilings on the square lat
 ## Lean 4 Verification Scope
 
 - **Scope (`lean/` & `comparator/` — `28` unconditional `PROVED` declarations, `0` custom axioms):** Selected finite, algebraic, and analytic steps of the proofs are verified in Lean 4 from Lean's three standard axioms alone; Theorems 1–4 themselves remain outside the formalization. We checked the formalization with `lake comparator` and checked the full export separately with `nanoda 0.4.32`. The verified steps include the Kasteleyn sign rule of Lemma 3.2, the Sylvester reduction and Hadamard bounds in the proof of Lemma 3.3, and face elimination, the inverse-column formula given the discrete Green equation, and discrete sine expansion in Appendix A.
+- **Crosswalk note for `v1.27`:** Line numbers in [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) reflect the earlier draft; all `28` theorem, lemma, proposition, and Appendix A references match frozen `v1.27`.
 
 See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md) for verification instructions and theorem-by-theorem mappings.
 
