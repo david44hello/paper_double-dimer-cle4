@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DoubleDimerCLE4",
+  "definition_names": [],
+  "theorem_names": [
+    "DoubleDimerCLE4.sec1_lambda",
+    "DoubleDimerCLE4.sec1_chain_tail",
+    "DoubleDimerCLE4.lemma_3_2_kasteleyn_signs",
+    "DoubleDimerCLE4.lemma_3_3_unipotent",
+    "DoubleDimerCLE4.lemma_3_3_rank_one_sum",
+    "DoubleDimerCLE4.lemma_3_3_sylvester",
+    "DoubleDimerCLE4.lemma_3_3_same_cut",
+    "DoubleDimerCLE4.lemma_3_3_minor_expansion",
+    "DoubleDimerCLE4.lemma_3_3_hadamard",
+    "DoubleDimerCLE4.lemma_3_3_minor_sum",
+    "DoubleDimerCLE4.lemma_3_3_uniform_majorant",
+    "DoubleDimerCLE4.lemma_3_3_ordered_tuples",
+    "DoubleDimerCLE4.lemma_3_3_summable",
+    "DoubleDimerCLE4.lemma_3_3_crossing_primal",
+    "DoubleDimerCLE4.lemma_3_3_crossing_face",
+    "DoubleDimerCLE4.lemma_3_3_sum_over_orders",
+    "DoubleDimerCLE4.prop_3_4_unipotent_parametrization",
+    "DoubleDimerCLE4.appA_face_elimination",
+    "DoubleDimerCLE4.appA_inverse_column",
+    "DoubleDimerCLE4.appA_sine_mode",
+    "DoubleDimerCLE4.appA_beta",
+    "DoubleDimerCLE4.appA_sine_coeff_bound",
+    "DoubleDimerCLE4.appA_sine_inversion",
+    "DoubleDimerCLE4.appA_top_side_solution",
+    "DoubleDimerCLE4.lemma_4_1_sign_second_moment",
+    "DoubleDimerCLE4.thm_4_sign_fourth_moment",
+    "DoubleDimerCLE4.lemma_4_2_flip",
+    "DoubleDimerCLE4.lemma_4_2_reflection"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

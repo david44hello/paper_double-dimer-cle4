@@ -1,0 +1,29 @@
+lean_name	place_in_paper	claim	status
+DoubleDimerCLE4.sec1_lambda	§1.1, normalizations	λ = √(π/8), 2λ = √(π/2)	PROVED
+DoubleDimerCLE4.sec1_chain_tail	§1.1, Polishness of the loop spaces	2 ∑_{j≥k} 2^{-j} = 2^{2-k}	PROVED
+DoubleDimerCLE4.lemma_3_2_kasteleyn_signs	Lemma 3.2, statement	the four Kasteleyn signs around a fine square have product −1	PROVED
+DoubleDimerCLE4.lemma_3_3_unipotent	Proof of Lemma 3.3	det A = 1, Tr A = 2: (A−I)² = 0, rank ≤ 1, A^{±1} = I ± u vᵗ, vᵗu = 0, balanced norms	PROVED
+DoubleDimerCLE4.lemma_3_3_rank_one_sum	Proof of Lemma 3.3	K_ρ − K ⊗ I₂ = ∑_s E_{e_s b_s} ⊗ (σ_s K(e_s,b_s) u vᵗ)	PROVED
+DoubleDimerCLE4.lemma_3_3_sylvester	Proof of Lemma 3.3	det K_ρ / det(K ⊗ I₂) = det(I + B) for invertible K (hypotheses: see WHAT_TO_READ.md)	PROVED
+DoubleDimerCLE4.lemma_3_3_same_cut	Proof of Lemma 3.3	same-cut entries of B vanish	PROVED
+DoubleDimerCLE4.lemma_3_3_minor_expansion	Proof of Lemma 3.3	det(I + B) = sum of all principal minors	PROVED
+DoubleDimerCLE4.lemma_3_3_hadamard	Proof of Lemma 3.3	Hadamard's bound |det M| ≤ (c√k)^k	PROVED
+DoubleDimerCLE4.lemma_3_3_minor_sum	Proof of Lemma 3.3	order-k principal minors: absolute sum ≤ N^k/k! (c√k)^k when |B_st| ≤ c	PROVED
+DoubleDimerCLE4.lemma_3_3_uniform_majorant	Proof of Lemma 3.3	order-k principal minors: absolute sum ≤ (CC′√k)^k/k! when N ≤ C/ε and |B_st| ≤ C′ε	PROVED
+DoubleDimerCLE4.lemma_3_3_ordered_tuples	Proof of Lemma 3.3	k! × order-k sum = sum over ordered k-tuples	PROVED
+DoubleDimerCLE4.lemma_3_3_summable	Proof of Lemma 3.3	(a√k)^k/k! is summable	PROVED
+DoubleDimerCLE4.lemma_3_3_crossing_primal	Proof of Lemma 3.3	σ_t K(e_t,b_t) = det(d, t_e) and σ_t K(e_t,b_t) n_e = −d (primal column)	PROVED
+DoubleDimerCLE4.lemma_3_3_crossing_face	Proof of Lemma 3.3	σ_t K(e_t,b_t) = det(d, n_e) and σ_t K(e_t,b_t) n_e = Jd (face column)	PROVED
+DoubleDimerCLE4.lemma_3_3_sum_over_orders	Proof of Lemma 3.3, last step	summing over k: uniform convergence given uniform convergence of each order and a summable bound	PROVED
+DoubleDimerCLE4.prop_3_4_unipotent_parametrization	Remark after Proposition 3.4	I + (u,v)ᵗ(−v,u) covers exactly the matrices with det 1 and trace 2	PROVED
+DoubleDimerCLE4.appA_face_elimination	Appendix A	the transpose of the face block kills the primal block and gives 4I − adjacency	PROVED
+DoubleDimerCLE4.appA_inverse_column	Appendix A	Q_e(x) = g(x, left(e)) − g(x, right(e)) and the primal difference equation	PROVED
+DoubleDimerCLE4.appA_sine_mode	Appendix A	for 1 ≤ k < N the sine–sinh modes are discrete harmonic with the stated side values	PROVED
+DoubleDimerCLE4.appA_beta	Appendix A	for 1 ≤ k < N a positive β_k exists and every positive solution has β_k ≍ k/N	PROVED
+DoubleDimerCLE4.appA_sine_coeff_bound	Appendix A	each sine coefficient has modulus at most 2 sup|h|	PROVED
+DoubleDimerCLE4.appA_sine_inversion	Appendix A	discrete sine inversion	PROVED
+DoubleDimerCLE4.appA_top_side_solution	Appendix A	the mode expansion has the given top-side interior data and zero data elsewhere, corners included	PROVED
+DoubleDimerCLE4.lemma_4_1_sign_second_moment	Proof of Lemma 4.1(1)	E[(c ∑ σ_γ x_γ)²] = c² ∑ x_γ², averaged over fair signs given the unsigned loops	PROVED
+DoubleDimerCLE4.thm_4_sign_fourth_moment	Proof of Theorem 4(1)	four-point identity N_ab N_cd + N_ac N_bd + N_ad N_bc − 2 N_abcd, averaged over fair signs given the unsigned loops	PROVED
+DoubleDimerCLE4.lemma_4_2_flip	Proof of Lemma 4.2(3)	the flip fixes T and sends H to 2T − H	PROVED
+DoubleDimerCLE4.lemma_4_2_reflection	Proof of Lemma 4.2(3)	reflection identification: H = G, given the inner-product equality, T_k → G and ‖H‖ ≤ ‖G‖	PROVED
