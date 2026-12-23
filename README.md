@@ -1,11 +1,13 @@
 # Double-Dimer Loops Break the Smooth-Boundary Barrier From Jagged Hole-Free Shapes to the Sphere
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v1.27` (December 17, 2026)  
+**Version:** v2  
+**Permanent record:** https://mathpreprints.org/KXXVI.UBCQX  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25549158  
 **Zenodo Concept DOI:** [10.5281/zenodo.25315860](https://doi.org/10.5281/zenodo.25315860)  
 **Hexagon:** [hexagon:2612.03269](https://hexagonmath.org/2612.03269)
 
-This repository contains the frozen manuscript (`v1.27`), public LaTeX source with figures, and Lean 4 formalization companion (`lean/` and `comparator/`) for *Double-Dimer Loops Break the Smooth-Boundary Barrier From Jagged Hole-Free Shapes to the Sphere*.
+This repository contains the frozen manuscript (`v2`), public LaTeX source with figures, and Lean 4 formalization companion (`lean/` and `comparator/`) for *Double-Dimer Loops Break the Smooth-Boundary Barrier From Jagged Hole-Free Shapes to the Sphere*.
 
 ## Summary
 
@@ -15,17 +17,16 @@ Superposing two independent uniform Temperleyan domino tilings on the square lat
 
 | Path | Description |
 | --- | --- |
-| `paper/double_dimer_cle4_v1.27.pdf` | Frozen `v1.27` manuscript PDF (61 pages; 19-page main body) |
-| `paper/double_dimer_cle4.tex` | Public LaTeX source for `v1.27` |
+| `paper/double_dimer_cle4_v2.pdf` | Frozen `v2` manuscript PDF (61 pages; 19-page main body) |
+| `paper/double_dimer_cle4_v2.tex` | Public LaTeX source for `v2` |
 | `paper/figures/` | Standalone figure PDFs (`fig1_double_dimer_overview.pdf`, `fig2_sylvester_cuts.pdf`) |
 | `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`DoubleDimerCLE4`, `28` unconditional `PROVED` declarations, `0` custom axioms) |
 | `comparator/` | Sandboxed `lake comparator` challenge file and configuration (`nanoda 0.4.32`) |
 | `SHA256SUMS` | SHA-256 checksums for the manuscript, source, figures, repository metadata, and frozen statement digest |
 
-## Lean 4 Verification Scope
+## Lean 4 Verification
 
-- **Scope (`lean/` & `comparator/` — `28` unconditional `PROVED` declarations, `0` custom axioms):** Selected finite, algebraic, and analytic steps of the proofs are verified in Lean 4 from Lean's three standard axioms alone; Theorems 1–4 themselves remain outside the formalization. We checked the formalization with `lake comparator` and checked the full export separately with `nanoda 0.4.32`. The verified steps include the Kasteleyn sign rule of Lemma 3.2, the Sylvester reduction and Hadamard bounds in the proof of Lemma 3.3, and face elimination, the inverse-column formula given the discrete Green equation, and discrete sine expansion in Appendix A.
-- **Crosswalk note for `v1.27`:** Line numbers in [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) reflect the earlier draft; all `28` theorem, lemma, proposition, and Appendix A references match frozen `v1.27`.
+Lean 4 source: https://github.com/david44hello/paper_double-dimer-cle4/tree/v1.27/lean (checked with `lake comparator` using `nanoda` 0.4.32). All 28 checked statements (the normalizing identities of Section 1.1, the sign rule in Lemma 3.2, the matrices in the remark after Proposition 3.4, and single steps in the proofs of Lemmas 3.3, 4.1, and 4.2, in the proof of Theorem 4, and in Appendix A, stated for general matrices, functions, or vectors, whose hypotheses this paper checks by hand for the double-dimer model, not in Lean) are proved unconditionally using only Lean's three standard axioms. Theorems 1–4, Propositions 2.1, 3.4, 3.6, and 3.7, and Lemmas 2.2, 2.3, 3.1–3.3, 3.5, 3.8, and 4.1–4.3 are not formalized as stated.
 
 See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), and [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md) for verification instructions and theorem-by-theorem mappings.
 
